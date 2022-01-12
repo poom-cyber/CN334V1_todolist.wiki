@@ -1,1 +1,1 @@
-[Tast Case link by Thapanapong Sinprommat](https://docs.google.com/spreadsheets/d/1zWQv6udl_3MSPRyUFx-oKKSz0u1BKqKuJ133DWka0pg/edit?usp=sharing)
+[Tast Case link](https://docs.google.com/spreadsheets/d/1zWQv6udl_3MSPRyUFx-oKKSz0u1BKqKuJ133DWka0pg/edit?usp=sharing)
